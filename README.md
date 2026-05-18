@@ -1,2 +1,3 @@
 # From-the-Other-Side
-Ghost sightings
+Ghostly encounters reporting website
+
